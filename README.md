@@ -89,21 +89,3 @@ Every tool uses only the Python standard library and reads a JSON dataset from i
 | Day-28 | `readiness_scorer.py` | integrating the ten pillars: Weighted readiness scorer for the day's checklist |
 | Day-29 | `profit_driver_simulator.py` | retail margin turnaround simulation: Profit driver sensitivity simulator |
 | Day-30 | `readiness_scorer.py` | 90-day leadership blueprint: Weighted readiness scorer for the day's checklist |
-
-## Repository layout
-```
-McKinsey-Forward-Leadership-Problem-Solving/
-  README.md
-  repo_metadata.json
-  backdate_commit_pipeline.py
-  Day-01/ ... Day-31/
-    README.md  metadata.json  playbook.md  <template>.yaml  <dataset>.json  <tool>.py
-```
-
-## Using the commit pipeline
-`backdate_commit_pipeline.py` creates a git history with one run: it initialises the repository on `main`, asks for a minimum and maximum number of commits per day, and writes commits for each day folder with author and committer dates on the matching August 2026 date (09:15 to 22:45 IST). Those commits are backdated, which git and GitHub record as authored dates. After it finishes, add your remote and push:
-
-```
-git remote add origin <your-repository-url>
-git push -u origin main
-```
